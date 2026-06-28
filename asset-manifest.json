@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/pomodoro/static/css/main.f855e6bc.css",
-    "main.js": "/pomodoro/static/js/main.6b5eca6b.js",
+    "main.js": "/pomodoro/static/js/main.c540d339.js",
     "static/js/453.20359781.chunk.js": "/pomodoro/static/js/453.20359781.chunk.js",
     "index.html": "/pomodoro/index.html",
     "main.f855e6bc.css.map": "/pomodoro/static/css/main.f855e6bc.css.map",
-    "main.6b5eca6b.js.map": "/pomodoro/static/js/main.6b5eca6b.js.map",
+    "main.c540d339.js.map": "/pomodoro/static/js/main.c540d339.js.map",
     "453.20359781.chunk.js.map": "/pomodoro/static/js/453.20359781.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.6b5eca6b.js"
+    "static/js/main.c540d339.js"
   ]
 }
